@@ -164,7 +164,7 @@ namespace Cygnus.TMLink.Protobuf.Services
                             if (gaugeRecord is GaugeBScan bScanRecord && bScanRecord.Measurements.Count > 0)
                             {
                                 var maxWidth = bScanRecord.Measurements.Max(m => m.AScan.WidthThickness);
-                                bScanRecord.ThicknessRange = maxWidth;
+                                bScanRecord.ThicknessRange = maxWidth / 1000;
                             }
 
                             transferRequest.Status = FileTransferState.Complete;
