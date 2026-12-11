@@ -38,9 +38,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="protobuf-net" Version="3.4.40" />
-		<PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.14" />
-		<PackageReference Include="Tmds.DBus" Version="0.95.1" />
+		<PackageReference Include="protobuf-net" Version="3.4.51" />
+		<PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+		<PackageReference Include="Tmds.DBus" Version="0.95.2" />
 	</ItemGroup>
 
 	<ItemGroup>
